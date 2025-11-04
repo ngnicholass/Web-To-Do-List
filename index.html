@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <h2 class="logo">📝 To-Do List</h2>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Tambah List</h1>
+    <div class="input-section">
+      <input type="text" id="todoName" placeholder="Nama Todo..." />
+      <textarea id="todoDesc" placeholder="Deskripsi Todo..."></textarea>
+      <button id="addBtn">Tambah Todo</button>
+    </div>
+
+    <ul id="todoList"></ul>
+  </main>
+
+  <script src="script.js"></script>
+
+  <footer class="footer">
+    <p>© 2025 To-Do List Web </p>
+    <p>IG: @ngnicholas_</p>
+  </footer>
+</body>
+</html>
