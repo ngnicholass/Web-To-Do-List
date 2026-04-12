@@ -1,6 +1,6 @@
 body {
   font-family: "Poppins", sans-serif;
-  background: #b1c3ff;
+  background: #cee6f0;
   margin: 0;
   display: flex;
   flex-direction: column;
@@ -8,7 +8,7 @@ body {
 }
 
 .navbar {
-  background-color: #007bff;
+  background-color: #98e0f1;
   color: white;
   padding: 10px 0;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
@@ -54,6 +54,30 @@ body {
   padding: 20px;
 }
 
+.about-card {
+  background: #eef3ff;
+  border: 1px solid #d0d9ff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  color: #2c3e50;
+}
+
+.about-card a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.about-card a:hover {
+  text-decoration: underline;
+}
+
+.about-note {
+  margin-top: 16px;
+  color: #555;
+  text-align: center;
+}
+
 h1 {
   text-align: center;
   color: #333;
@@ -73,7 +97,7 @@ input, textarea {
 }
 
 button {
-  background-color: #007bff;
+  background-color: #65d4de;
   color: white;
   border: none;
   border-radius: 8px;
@@ -131,7 +155,7 @@ ul {
 }
 
 .footer {
-  background-color: #007bff;
+  background-color: #98e0f1;
   color: white;
   text-align: center;
   padding: 12px 0;
